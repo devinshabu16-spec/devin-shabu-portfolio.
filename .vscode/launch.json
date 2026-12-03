@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Open Portfolio in Edge",
+      "type": "msedge",
+      "request": "launch",
+      "url": "http://localhost:8080/index.html",
+      "preLaunchTask": "Start Portfolio Server"
+    },
+    {
+      "name": "Open Portfolio in Chrome",
+      "type": "chrome",
+      "request": "launch",
+      "url": "http://localhost:8080/index.html",
+      "preLaunchTask": "Start Portfolio Server"
+    }
+  ]
+}
